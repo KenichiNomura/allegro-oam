@@ -1,0 +1,15 @@
+[project]
+name = "allegro-aom"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "ase>=3.28.0",
+    "fairchem-core>=2.19.0",
+    "lmdb>=1.7.3",
+    "nequip>=0.17.1",
+    "nequip-allegro>=0.8.2",
+    "numpy>=2.4.4",
+    "pymatgen>=2026.3.23",
+]
