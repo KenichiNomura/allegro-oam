@@ -26,13 +26,11 @@ References:
 ## Dependency Setup
 
 Use the NequIP Allegro package from PyPI, which is named `nequip-allegro`.
-Do not use the unrelated PyPI package named `allegro`.
 
 ```bash
 export UV_CACHE_DIR=/tmp/$USER/uv-cache
 export MPLCONFIGDIR=/tmp/$USER/mpl
 
-uv remove allegro
 uv add nequip-allegro fairchem-core pymatgen matbench-discovery
 ```
 
